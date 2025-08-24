@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoMapa - Reciclagem Consciente</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <img src="./assets/logo.png" alt="EcoMapa-Logo" />
+          <h1>Eco<span>Mapa</span></h1>
+        </div>
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+          <ul>
+            <li>
+              <a href="#inicio" class="nav-link active" data-page="inicio"
+                >Início</a
+              >
+            </li>
+            <li><a href="#mapa" class="nav-link" data-page="mapa">Mapa</a></li>
+            <li>
+              <a href="#sobre" class="nav-link" data-page="sobre">Sobre</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="page active">
+        <div class="hero">
+          <div class="hero-content">
+            <h2>Transforme hoje o amanhã</h2>
+            <p>
+              Reciclar é mais que uma ação, é uma atitude de cuidado com o
+              planeta e com as futuras gerações. Junte-se a nós nessa missão!
+            </p>
+            <a href="#mapa" class="btn nav-link" data-page="mapa"
+              >Encontrar Pontos de Reciclagem</a
+            >
+          </div>
+        </div>
+
+        <div class="importance-section">
+          <div class="container">
+            <h2 class="section-title">Por que Reciclar?</h2>
+            <div class="importance-content">
+              <p>
+                A reciclagem é um dos pilares mais importantes para a construção
+                de um futuro sustentável. Através dela, reduzimos a extração de
+                recursos naturais, economizamos energia, diminuímos a poluição e
+                geramos empregos.
+              </p>
+              <p>
+                Cada material reciclado representa um passo em direção a um
+                planeta mais saudável e equilibrado. Pequenas ações individuais
+                se transformam em grandes impactos coletivos quando unimos
+                forças por essa causa.
+              </p>
+            </div>
+            <div class="stats">
+              <div class="stat-item">
+                <i class="fas fa-recycle"></i>
+                <h3>85%</h3>
+                <p>do lixo produzido pode ser reciclado</p>
+              </div>
+              <div class="stat-item">
+                <i class="fas fa-tree"></i>
+                <h3>50%</h3>
+                <p>de economia de energia com reciclagem</p>
+              </div>
+              <div class="stat-item">
+                <i class="fas fa-water"></i>
+                <h3>80%</h3>
+                <p>de redução no uso de água</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-intro">
+          <div class="container">
+            <div class="map-intro-content">
+              <h2 class="section-title">Encontre pontos de coleta próximos</h2>
+              <p>
+                Utilize nosso mapa interativo para localizar os pontos de
+                descarte mais próximos de você. São mais de 27 locais espalhados
+                pela cidade, com informações detalhadas sobre horários de
+                funcionamento e tipos de materiais aceitos.
+              </p>
+              <a href="#mapa" class="btn btn-outline nav-link" data-page="mapa"
+                >Explorar Mapa</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="mapa" class="page">
+        <div class="map-container">
+          <div class="container">
+            <h2 class="section-title">Mapa de Pontos de Reciclagem</h2>
+
+            <div class="map-search">
+              <input
+                type="text"
+                class="search-input"
+                id="address-search"
+                placeholder="Buscar por endereço, cidade ou tipo de material..."
+              />
+            </div>
+            <div id="map"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="page">
+        <div class="mission-section">
+          <div class="container">
+            <h2 class="section-title">Nossa Missão</h2>
+            <div class="mission-content">
+              <p>
+                Promover a conscientização ambiental através da educação sobre
+                reciclagem e facilitar o acesso aos pontos de coleta, conectando
+                pessoas que querem descartar corretamente seus resíduos com
+                locais preparados para recebê-los.
+              </p>
+              <p>
+                Acreditamos que pequenas ações diárias podem transformar
+                realidades e que juntos podemos construir um planeta mais limpo
+                e sustentável para as futuras gerações.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="definition-section">
+          <div class="container">
+            <div class="definition-content">
+              <div class="definition-text">
+                <h2 class="section-title">O que é Reciclagem?</h2>
+                <p>
+                  Reciclagem é o processo de transformação de materiais usados
+                  em novos produtos, reintegrando-os ao ciclo de produção. Esse
+                  processo reduz o consumo de recursos naturais, diminui a
+                  quantidade de lixo enviado para aterros sanitários e contribui
+                  para a preservação do meio ambiente.
+                </p>
+                <p>
+                  Através da reciclagem, materiais que seriam descartados como
+                  lixo são processados e se tornam matéria-prima para a
+                  fabricação de novos itens, fechando o ciclo de vida dos
+                  produtos de maneira sustentável.
+                </p>
+              </div>
+              <div class="definition-image">
+                <img
+                  src="https://img.freepik.com/fotos-gratis/reciclar-conceito-com-mulher-colecionar-lixo_23-2147825503.jpg"
+                  alt="Processo de Reciclagem"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="recycling-types">
+          <div class="container">
+            <h2 class="section-title">Tipos de Reciclagem</h2>
+            <div class="types-grid">
+              <div class="type-card">
+                <div class="type-image">
+                  <img
+                    src="https://www.reciclasampa.com.br/imgs/conteudos/02_papel.jpg"
+                    alt="Reciclagem de Papel"
+                  />
+                </div>
+                <div class="type-content">
+                  <h3>Papel</h3>
+                  <p>
+                    Jornais, revistas, caixas de papelão e embalagens podem ser
+                    reciclados diversas vezes, poupando árvores e reduzindo o
+                    desmatamento.
+                  </p>
+                </div>
+              </div>
+              <div class="type-card">
+                <div class="type-image">
+                  <img
+                    src="https://img.freepik.com/fotos-gratis/mao-segurando-o-saco-plastico-com-garrafas_23-2149449796.jpg?t=st=1756049573~exp=1756053173~hmac=736d12af0618f3ccdf08377628ad9a80e2f71bd9acf03dcf01df0b567056e97a&w=1060"
+                    alt="Reciclagem de Plástico"
+                  />
+                </div>
+                <div class="type-content">
+                  <h3>Plástico</h3>
+                  <p>
+                    Garrafas, embalagens e sacolas plásticas podem ser
+                    transformadas em novos produtos, reduzindo a poluição
+                    ambiental.
+                  </p>
+                </div>
+              </div>
+              <div class="type-card">
+                <div class="type-image">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTewX1tpRqBh4k4pl69vdl95ddZdwSMuyJMa2TRudICb1pJoDi0etzysfsIBITlTR93Q48&usqp=CAU"
+                    alt="Reciclagem de Vidro"
+                  />
+                </div>
+                <div class="type-content">
+                  <h3>Vidro</h3>
+                  <p>
+                    O vidro é 100% reciclável e pode ser reaproveitado
+                    infinitamente sem perder suas propriedades, economizando
+                    energia e recursos.
+                  </p>
+                </div>
+              </div>
+              <div class="type-card">
+                <div class="type-image">
+                  <img
+                    src="https://www.cicloligas.com.br/blog/wp-content/uploads/2024/07/20561516.jpg"
+                    alt="Reciclagem de Metal"
+                  />
+                </div>
+                <div class="type-content">
+                  <h3>Metal</h3>
+                  <p>
+                    Latas de alumínio e aço são altamente recicláveis,
+                    economizando até 95% da energia necessária para produzir
+                    metal novo.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefits-section">
+          <div class="container">
+            <h2 class="section-title">Importância da Reciclagem</h2>
+            <div class="benefits-grid">
+              <div class="benefit-card">
+                <div class="benefit-icon">
+                  <i class="fas fa-globe-americas"></i>
+                </div>
+                <h3>Benefícios Ambientais</h3>
+                <p>
+                  Reduz a poluição do solo, água e ar, conserva recursos
+                  naturais, diminui o desmatamento e ajuda a preservar
+                  ecossistemas.
+                </p>
+              </div>
+              <div class="benefit-card">
+                <div class="benefit-icon">
+                  <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3>Benefícios Econômicos</h3>
+                <p>
+                  Gera empregos, reduz custos de produção, economiza energia e
+                  cria oportunidades de negócios sustentáveis.
+                </p>
+              </div>
+              <div class="benefit-card">
+                <div class="benefit-icon">
+                  <i class="fas fa-users"></i>
+                </div>
+                <h3>Benefícios Sociais</h3>
+                <p>
+                  Promove a conscientização, melhora a qualidade de vida,
+                  fortalece a cidadania e cria comunidades mais sustentáveis.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>EcoRecicla</h3>
+            <p>
+              Transformando o mundo através da reciclagem consciente e
+              acessível.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Links Rápidos</h3>
+            <a href="#inicio" class="nav-link" data-page="inicio">Início</a>
+            <a href="#mapa" class="nav-link" data-page="mapa">Mapa</a>
+            <a href="#sobre" class="nav-link" data-page="sobre">Sobre</a>
+          </div>
+          <div class="footer-column">
+            <h3>Contato</h3>
+            <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+            <p><i class="fas fa-envelope"></i> contato@ecorecicla.com</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 EcoRecicla - Todos os direitos reservados</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBXZgobA_5U-YofAe0X15WvBuvbqbajORY&callback=initMap"
+    ></script>
+    <script>
+      window.chtlConfig = { chatbotId: "9944395954" };
+    </script>
+    <script
+      async
+      data-id="9944395954"
+      id="chtl-script"
+      type="text/javascript"
+      src="https://chatling.ai/js/embed.js"
+    ></script>
+  </body>
+</html>

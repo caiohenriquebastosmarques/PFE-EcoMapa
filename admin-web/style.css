@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f0f4f9; /* Um fundo cinza claro */
+}
+
+.card {
+  background-color: white;
+  border-radius: 1.5rem; /* cantos super arredondados */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.tab-button.active {
+  border-bottom: 3px solid #1a73e8; /* Cor azul do Google */
+  color: #1a73e8;
+  font-weight: 600;
+}
+
+.tab-button:not(.active) {
+  color: #5f6368;
+}
+
+.tab-button:hover {
+  color: #1a73e8;
+}
+
+#map {
+  height: 600px;
+  width: 100%;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* Estilo para os InfoWindows do Google Maps */
+.gm-style .gm-style-iw-d {
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+}
+
+.gm-style .gm-style-iw-d .title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #3c4043;
+  margin-bottom: 0.25rem;
+}
+
+.gm-style .gm-style-iw-d .address {
+  color: #70757a;
+  font-size: 0.9rem;
+}
+
+.gm-style .gm-style-iw-d .description {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #5f6368;
+}

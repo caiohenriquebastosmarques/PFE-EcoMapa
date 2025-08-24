@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoMapa Admin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="flex items-center justify-center min-h-screen p-4 md:p-8">
+    <div
+      id="login-section"
+      class="w-full max-w-lg p-8 space-y-8 card transition-opacity duration-500 ease-in-out opacity-100"
+    >
+      <div class="flex flex-col items-center justify-center space-y-4">
+        <img src="img/minha_logo.png" alt="EcoMapa Logo" class="h-20 w-auto" />
+        <h2 class="text-3xl font-bold text-center text-gray-800">
+          EcoMapa Admin
+        </h2>
+        <h3 class="text-xl text-center text-gray-600">Entrar na sua conta</h3>
+      </div>
+      <form id="login-form" class="space-y-6">
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700"
+            >Email</label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm p-3 focus:border-blue-500 focus:ring focus:ring-blue-200 focus:ring-opacity-50"
+            placeholder="admin@ecomapa.com"
+            required
+          />
+        </div>
+        <div>
+          <label for="password" class="block text-sm font-medium text-gray-700"
+            >Senha</label
+          >
+          <input
+            type="password"
+            id="password"
+            name="password"
+            class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm p-3 focus:border-blue-500 focus:ring focus:ring-blue-200 focus:ring-opacity-50"
+            placeholder="senha123"
+            required
+          />
+        </div>
+        <button
+          type="submit"
+          class="w-full flex justify-center py-3 px-4 rounded-lg shadow-md text-base font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors duration-200"
+        >
+          Entrar
+        </button>
+        <div id="login-message" class="text-center text-sm text-red-500 hidden">
+          Email ou senha incorretos.
+        </div>
+      </form>
+    </div>
+
+    <div
+      id="dashboard-section"
+      class="hidden w-full max-w-7xl transition-opacity duration-500 ease-in-out opacity-0"
+    >
+      <div class="card p-6 md:p-8">
+        <header
+          class="flex flex-col md:flex-row justify-between items-center mb-6"
+        >
+          <div class="flex items-center space-x-4">
+            <img
+              src="img/minha_logo.png"
+              alt="EcoMapa Logo"
+              class="h-12 w-auto"
+            />
+            <h1 class="text-3xl font-bold text-gray-800">
+              Painel de Locais de Reciclagem
+            </h1>
+          </div>
+          <button
+            id="logout-button"
+            class="py-2 px-6 rounded-full bg-gray-200 text-sm font-medium text-gray-700 hover:bg-gray-300 transition-colors duration-200 mt-4 md:mt-0"
+          >
+            Sair
+          </button>
+        </header>
+
+        <div class="flex justify-between items-center mb-4">
+          <h2 class="text-xl font-semibold text-gray-700">
+            Gerenciar Locais
+          </h2>
+          <button
+            id="add-location-button"
+            class="py-2 px-5 rounded-md bg-blue-600 text-sm font-medium text-white hover:bg-blue-700 transition-colors duration-200"
+          >
+            Adicionar Novo
+          </button>
+        </div>
+        <div class="overflow-x-auto card p-4 md:p-6">
+          <table class="min-w-full divide-y divide-gray-200">
+            <thead class="bg-gray-50">
+              <tr>
+                <th
+                  scope="col"
+                  class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"
+                >
+                  Nome
+                </th>
+                <th
+                  scope="col"
+                  class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"
+                >
+                  Endereço
+                </th>
+                <th
+                  scope="col"
+                  class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"
+                >
+                  Ações
+                </th>
+              </tr>
+            </thead>
+            <tbody
+              id="locations-table-body"
+              class="bg-white divide-y divide-gray-200"
+            ></tbody>
+          </table>
+        </div>
+        <div id="location-form-container" class="mt-8 card p-6 hidden">
+          <h3 class="text-lg font-semibold text-gray-800 mb-4">
+            Adicionar/Editar Local
+          </h3>
+          <form id="location-form" class="space-y-4">
+            <input type="hidden" id="location-id" />
+            <div>
+              <label
+                for="location-name"
+                class="block text-sm font-medium text-gray-700"
+                >Nome</label
+              >
+              <input
+                type="text"
+                id="location-name"
+                name="location-name"
+                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+                required
+              />
+            </div>
+            <div>
+              <label
+                for="location-phone"
+                class="block text-sm font-medium text-gray-700"
+                >Telefone</label
+              >
+              <input
+                type="text"
+                id="location-phone"
+                name="location-phone"
+                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+              />
+            </div>
+            <div>
+              <label
+                for="location-address"
+                class="block text-sm font-medium text-gray-700"
+                >Endereço</label
+              >
+              <input
+                type="text"
+                id="location-address"
+                name="location-address"
+                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+                required
+              />
+            </div>
+            <div>
+              <label
+                for="location-description"
+                class="block text-sm font-medium text-gray-700"
+                >Descrição</label
+              >
+              <textarea
+                id="location-description"
+                name="location-description"
+                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+              ></textarea>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label
+                  for="location-lat"
+                  class="block text-sm font-medium text-gray-700"
+                  >Latitude</label
+                >
+                <input
+                  type="number"
+                  step="any"
+                  id="location-lat"
+                  name="location-lat"
+                  class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="location-lng"
+                  class="block text-sm font-medium text-gray-700"
+                  >Longitude</label
+                >
+                <input
+                  type="number"
+                  step="any"
+                  id="location-lng"
+                  name="location-lng"
+                  class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+                  required
+                />
+              </div>
+            </div>
+            <div>
+              <label
+                for="location-hours"
+                class="block text-sm font-medium text-gray-700"
+                >Horário de Funcionamento</label
+              >
+              <input
+                type="text"
+                id="location-hours"
+                name="location-hours"
+                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2"
+              />
+            </div>
+            <div class="flex justify-end space-x-2">
+              <button
+                type="button"
+                id="cancel-location-button"
+                class="py-2 px-4 rounded-md text-sm font-medium text-gray-700 bg-gray-200 hover:bg-gray-300"
+              >
+                Cancelar
+              </button>
+              <button
+                type="submit"
+                class="py-2 px-4 rounded-md text-sm font-medium text-white bg-green-600 hover:bg-green-700"
+              >
+                Salvar
+              </button>
+            </div>
+          </form>
+        </div>
+        <div id="map" class="mt-8"></div>
+      </div>
+    </div>
+
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBXZgobA_5U-YofAe0X15WvBuvbqbajORY&callback=initMap"
+    ></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
